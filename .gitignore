@@ -1,0 +1,8 @@
+# Swift Package Manager 的本地构建产物。
+.build/
+
+# 打包生成的应用目录。
+dist/
+
+# macOS Finder 元数据。
+.DS_Store
